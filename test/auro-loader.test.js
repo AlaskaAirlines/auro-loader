@@ -453,6 +453,33 @@ describe("auro-loader", () => {
       );
     });
 
+    it("accepts a numeric string set directly on the messageInterval property", async () => {
+      const el = await fixture(html`
+        <auro-loader message-interval="10000">
+          <span slot="message">First</span>
+          <span slot="message">Second</span>
+        </auro-loader>
+      `);
+
+      const items = el.querySelectorAll('[slot="message"]');
+
+      await expect(items[1].hidden).to.be.true;
+
+      // Frameworks that set properties (React 19, Vue `.prop`) pass a quoted
+      // value through as a string, bypassing the attribute converter.
+      el.messageInterval = "20";
+      await el.updateComplete;
+
+      await expect(el.messageInterval).to.equal(20);
+      await expect(el.getAttribute("message-interval")).to.equal("20");
+
+      await waitUntil(
+        () => visibleIndex(items) === 1,
+        "a numeric string interval did not drive the cycle",
+        { timeout: 1000 },
+      );
+    });
+
     it("falls back to the default interval when messageInterval is not a positive finite number", async () => {
       const el = await fixture(html`
         <auro-loader message-interval="abc">

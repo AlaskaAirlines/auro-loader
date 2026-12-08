@@ -167,7 +167,7 @@ export class AuroLoader extends LitElement {
       /**
        * Sets how long each message shows before the next one appears, in milliseconds. Applies only when more than one message is in the `message` slot.
        * Values that aren't a positive number up to 2147483647 fall back to the default.
-       * @type {number}
+       * @type {number | `${number}`}
        * @default 5000
        */
       messageInterval: {

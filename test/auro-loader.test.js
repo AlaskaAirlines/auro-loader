@@ -453,6 +453,36 @@ describe("auro-loader", () => {
       );
     });
 
+    // Frameworks that set properties (React 19, Vue `.prop`) pass a quoted
+    // value through as a string, bypassing the attribute converter, so both
+    // forms must behave the same when set directly on the property.
+    for (const value of [20, "20"]) {
+      it(`accepts ${typeof value} ${JSON.stringify(value)} set directly on the messageInterval property`, async () => {
+        const el = await fixture(html`
+          <auro-loader message-interval="10000">
+            <span slot="message">First</span>
+            <span slot="message">Second</span>
+          </auro-loader>
+        `);
+
+        const items = el.querySelectorAll('[slot="message"]');
+
+        await expect(items[1].hidden).to.be.true;
+
+        el.messageInterval = value;
+        await el.updateComplete;
+
+        await expect(el.messageInterval).to.equal(20);
+        await expect(el.getAttribute("message-interval")).to.equal("20");
+
+        await waitUntil(
+          () => visibleIndex(items) === 1,
+          `a ${typeof value} interval did not drive the cycle`,
+          { timeout: 1000 },
+        );
+      });
+    }
+
     it("falls back to the default interval when messageInterval is not a positive finite number", async () => {
       const el = await fixture(html`
         <auro-loader message-interval="abc">

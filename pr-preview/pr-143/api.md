@@ -66,6 +66,8 @@ An animated loading indicator that shows people a task is in progress, with opti
 | --ds-auro-loader-message-color    | Color of the text in the `message` slot.                                                                                                              |
 | --ds-auro-loader-message-spacing  | Space between the animation and the `message` slot content.                                                                                           |
 <!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../docs/pages/examples.md) -->
+<!-- The below content is automatically added from ./../docs/pages/examples.md -->
 
 ## Basic
 
@@ -84,7 +86,6 @@ This example shows the `ringworm`, `orbit`, `pulse`, and `laser` loader types. T
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/basic.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-loader ringworm&gt;&lt;/auro-loader&gt;
 &lt;auro-loader orbit&gt;&lt;/auro-loader&gt;
 &lt;auro-loader pulse&gt;&lt;/auro-loader&gt;
@@ -114,7 +115,6 @@ Use `appearance="brand"` to show the loader in the brand color on any background
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/brand-appearance.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/brand-appearance.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-loader ringworm appearance="brand"&gt;&lt;/auro-loader&gt;
 &lt;auro-loader orbit appearance="brand"&gt;&lt;/auro-loader&gt;
 &lt;auro-loader pulse appearance="brand"&gt;&lt;/auro-loader&gt;</code></pre>
@@ -137,7 +137,6 @@ Use `appearance="inverse"` on dark backgrounds.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/inverse-appearance.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/inverse-appearance.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-loader ringworm appearance="inverse"&gt;&lt;/auro-loader&gt;
 &lt;auro-loader orbit appearance="inverse"&gt;&lt;/auro-loader&gt;
 &lt;auro-loader pulse appearance="inverse"&gt;&lt;/auro-loader&gt;</code></pre>
@@ -166,7 +165,6 @@ Use `xs` for the smallest loader.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/xs.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/xs.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-loader ringworm xs&gt;&lt;/auro-loader&gt;
 &lt;auro-loader orbit xs&gt;&lt;/auro-loader&gt;
 &lt;auro-loader pulse xs&gt;&lt;/auro-loader&gt;</code></pre>
@@ -189,7 +187,6 @@ Use `sm` for a loader bigger than the default.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/sm.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/sm.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-loader ringworm sm&gt;&lt;/auro-loader&gt;
 &lt;auro-loader orbit sm&gt;&lt;/auro-loader&gt;
 &lt;auro-loader pulse sm&gt;&lt;/auro-loader&gt;</code></pre>
@@ -212,7 +209,6 @@ Use `md` for a loader bigger than `sm`.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/md.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/md.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-loader ringworm md&gt;&lt;/auro-loader&gt;
 &lt;auro-loader orbit md&gt;&lt;/auro-loader&gt;
 &lt;auro-loader pulse md&gt;&lt;/auro-loader&gt;</code></pre>
@@ -235,7 +231,6 @@ Use `lg` for the largest loader.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/lg.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/lg.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-loader ringworm lg&gt;&lt;/auro-loader&gt;
 &lt;auro-loader orbit lg&gt;&lt;/auro-loader&gt;
 &lt;auro-loader pulse lg&gt;&lt;/auro-loader&gt;</code></pre>
@@ -270,7 +265,6 @@ Use the `message` slot to display one or more messages alongside the animation. 
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/cycling-messages.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/cycling-messages.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-loader orbit message-interval="4000"&gt;
   &lt;span slot="message"&gt;Hang tight...&lt;/span&gt;
   &lt;span slot="message"&gt;Thanks for your patience...&lt;/span&gt;
@@ -303,7 +297,6 @@ Use the `message-position` attribute to control where the `message` slot content
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/message-position-static.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/message-position-static.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-loader orbit message-position="left"&gt;
   &lt;span slot="message"&gt;Loading...&lt;/span&gt;
 &lt;/auro-loader&gt;</code></pre>
@@ -326,7 +319,6 @@ Use the `message-position` attribute to control where the `message` slot content
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/message-position-cycling.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/message-position-cycling.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-loader orbit message-position="top" message-interval="4000"&gt;
   &lt;span slot="message"&gt;Hang tight...&lt;/span&gt;
   &lt;span slot="message"&gt;Thanks for your patience...&lt;/span&gt;
@@ -365,7 +357,6 @@ The text in the `message` and default slots scales with the loader size, from sm
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/message-size.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/message-size.html -->
-
 <pre class="language-html"><code class="language-html">&lt;div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--ds-size-400, 2rem);"&gt;
   &lt;auro-loader orbit xs&gt;
     &lt;span slot="message"&gt;Extra small&lt;/span&gt;
@@ -406,7 +397,6 @@ When people turn on reduced motion, the loader shows text instead of the animati
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/static-label.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/static-label.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-loader ringworm&gt;Ringworm&lt;/auro-loader&gt;
 &lt;auro-loader orbit&gt;Orbit&lt;/auro-loader&gt;
 &lt;auro-loader pulse&gt;Pulse&lt;/auro-loader&gt;</code></pre>
@@ -430,7 +420,6 @@ When only the `message` slot has content and reduced motion is on, the loader sh
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/reduced-motion-message-only.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/reduced-motion-message-only.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-loader orbit&gt;
   &lt;span slot="message"&gt;Hang tight...&lt;/span&gt;
   &lt;span slot="message"&gt;Thanks for your patience...&lt;/span&gt;
@@ -446,7 +435,7 @@ If both slots have content, only `message` shows under normal motion. When peopl
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=../apiExamples/reduced-motion-combined.html) -->
 <!-- The below content is automatically added from ../apiExamples/reduced-motion-combined.html -->
 <auro-loader orbit>
-    Please wait while we retrieve your reservation.
+  Please wait while we retrieve your reservation.
 <span slot="message">Hang tight...</span>
 <span slot="message">Thanks for your patience...</span>
 </auro-loader>
@@ -456,7 +445,6 @@ If both slots have content, only `message` shows under normal motion. When peopl
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/reduced-motion-combined.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/reduced-motion-combined.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-loader orbit&gt;
   Please wait while we retrieve your reservation.
   &lt;span slot="message"&gt;Hang tight...&lt;/span&gt;
@@ -475,12 +463,12 @@ Use `::part(element)` in your CSS to change things like the speed of the animati
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=../apiExamples/custom-speed.html) -->
 <!-- The below content is automatically added from ../apiExamples/custom-speed.html -->
 <style>
-    .slow::part(element) {
-      animation-duration: 8s;
-    }
-    .fast::part(element) {
-      animation-duration: 1s;
-    }
+  .slow::part(element) {
+    animation-duration: 8s;
+  }
+  .fast::part(element) {
+    animation-duration: 1s;
+  }
 </style>
 <auro-loader class="slow" orbit md></auro-loader>
 <auro-loader class="fast" orbit lg></auro-loader>
@@ -490,7 +478,6 @@ Use `::part(element)` in your CSS to change things like the speed of the animati
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/custom-speed.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/custom-speed.html -->
-
 <pre class="language-html"><code class="language-html">&lt;style&gt;
   .slow::part(element) {
     animation-duration: 8s;
@@ -522,7 +509,6 @@ To use a custom color, set the CSS `color` property on `<auro-loader>`. The load
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/custom-color.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/custom-color.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-loader style="color: var(--ds-color-brand-tropical-300)" ringworm md&gt;&lt;/auro-loader&gt;
 &lt;auro-loader style="color: var(--ds-color-brand-goldcoast-300)" orbit md&gt;&lt;/auro-loader&gt;
 &lt;auro-loader style="color: var(--ds-color-brand-alpine-400)" pulse md&gt;&lt;/auro-loader&gt;</code></pre>
@@ -536,7 +522,6 @@ Restyle the component by changing the values of the following tokens.
 <!-- Remove section if component does not have any component specific tokens -->
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
 <!-- The below code snippet is automatically added from ./../src/styles/tokens.scss -->
-
 <pre class="language-scss"><code class="language-scss">:host {
   --ds-auro-loader-background-color: currentcolor;
   --ds-auro-loader-border-color: currentcolor;
@@ -546,4 +531,5 @@ Restyle the component by changing the values of the following tokens.
 &#10;  // TODO(design): placeholder pending Figma/typography sign-off
   --ds-auro-loader-message-spacing: 0.5rem;
 }</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
 <!-- AURO-GENERATED-CONTENT:END -->

@@ -72,8 +72,8 @@ function isValidMessageInterval(value) {
  * @summary An animated loading indicator with several types, sizes, appearances, and optional rotating messages.
  * @customElement auro-loader
  *
- * @slot - Text shown in place of the animation for people who turn on reduced motion, for example "Loading your reservation". Defaults to "Loading..." unless the `message` slot has content. Screen readers read it only when reduced motion is on, and it isn't shown for the `laser` type.
- * @slot message - Messages to show beside the animation, for example "Hang tight...". Screen readers politely announce them as they change, and when you slot more than one, they rotate every `messageInterval` milliseconds until someone turns on reduced motion. Not shown for `laser`.
+ * @slot - Text shown in place of the animation for people who turn on reduced motion, for example "Loading your reservation". Defaults to "Loading..." unless the `message` slot has content. Screen readers read it only when reduced motion is on, and it isn't shown for the `laser` type. {@category a11y}
+ * @slot message - Messages to show beside the animation, for example "Hang tight...". Screen readers politely announce them as they change, and when you slot more than one, they rotate every `messageInterval` milliseconds until someone turns on reduced motion. Not shown for `laser`. {@category ui}
  * @csspart element - Each animated shape of the loader, a `<span>` or, for `ringworm`, an `<svg>`. Use it to change things like the speed of the animation.
  * @csspart message - The region that wraps the `message` slot content. Hidden for the `laser` type.
  * @cssprop --ds-auro-loader-color - Color of the loader animation and the default slot text.
@@ -150,6 +150,7 @@ export class AuroLoader extends LitElement {
        * Sets the loader's color. Use `default` to match the surrounding text color, `inverse` on dark backgrounds, and `brand` for the brand color on any background.
        * @type {'default' | 'inverse' | 'brand'}
        * @default 'default'
+       * @category ui
        */
       appearance: {
         type: String,
@@ -158,6 +159,7 @@ export class AuroLoader extends LitElement {
 
       /**
        * Shows a thin bar at the top of the page that moves across its width instead of a circular animation. The default and `message` slots aren't shown, because the bar has no room for text.
+       * @category ui
        */
       laser: {
         type: Boolean,
@@ -169,6 +171,7 @@ export class AuroLoader extends LitElement {
        * Values that aren't a positive number up to 2147483647 fall back to the default.
        * @type {number | `${number}`}
        * @default 5000
+       * @category behavior
        */
       messageInterval: {
         type: Number,
@@ -185,6 +188,7 @@ export class AuroLoader extends LitElement {
        * Sets the position of the `message` slot content relative to the loading animation. An invalid value falls back to `bottom`.
        * @type {'top' | 'right' | 'bottom' | 'left'}
        * @default 'bottom'
+       * @category ui
        */
       messagePosition: {
         type: String,
@@ -199,6 +203,7 @@ export class AuroLoader extends LitElement {
 
       /**
        * Sets the loader to its largest size, bigger than `md`. The message text scales up with it.
+       * @category ui
        */
       lg: {
         type: Boolean,
@@ -207,6 +212,7 @@ export class AuroLoader extends LitElement {
 
       /**
        * Sets the loader to a medium size, bigger than `sm`. The message text scales up with it.
+       * @category ui
        */
       md: {
         type: Boolean,
@@ -217,6 +223,7 @@ export class AuroLoader extends LitElement {
        * Deprecated: Use `appearance="inverse"` instead.
        * Sets the loader color for dark backgrounds.
        * @deprecated Use `appearance="inverse"` instead.
+       * @category ui
        */
       onDark: {
         type: Boolean,
@@ -228,6 +235,7 @@ export class AuroLoader extends LitElement {
        * Deprecated: Use `appearance="brand"` instead.
        * Sets the loader to the brand color.
        * @deprecated Use `appearance="brand"` instead.
+       * @category ui
        */
       onLight: {
         type: Boolean,
@@ -237,6 +245,7 @@ export class AuroLoader extends LitElement {
 
       /**
        * Shows a faint ring with a brighter arc that circles it.
+       * @category ui
        */
       orbit: {
         type: Boolean,
@@ -245,6 +254,7 @@ export class AuroLoader extends LitElement {
 
       /**
        * Shows three dots that pulse in turn.
+       * @category ui
        */
       pulse: {
         type: Boolean,
@@ -253,6 +263,7 @@ export class AuroLoader extends LitElement {
 
       /**
        * Shows a ring that rotates while its arc grows and shrinks.
+       * @category ui
        */
       ringworm: {
         type: Boolean,
@@ -261,6 +272,7 @@ export class AuroLoader extends LitElement {
 
       /**
        * Sets the loader to a small size, bigger than the default. The message text scales up with it.
+       * @category ui
        */
       sm: {
         type: Boolean,
@@ -269,6 +281,7 @@ export class AuroLoader extends LitElement {
 
       /**
        * Sets the loader to its smallest size, smaller than the default. The message text scales down with it.
+       * @category ui
        */
       xs: {
         type: Boolean,
